@@ -1,4 +1,4 @@
-# 🏧 ATMS - CICD 트러블슈팅(SSH Permission Denied편)
+# 🚀 ATMS - CICD 트러블슈팅(SSH Permission Denied편)
 
 #프로젝트 #트러블슈팅 #SSH #Jenkins #Linux #SELinux #AI #ClaudeCode
 
@@ -8,7 +8,7 @@
 
 지난 시간에 Jenkins 컨테이너를 띄우고, GitLab과 배포 서버 양쪽에 인증을 연결해 파이프라인의 뼈대를 만들었다.
 
-## ▶ [[🏧 ATMS - CICD 구성]]
+## ▶ [[🚀 ATMS - CICD 구성]]
 
 이번 시간에는 그 파이프라인을 실제로 돌리자마자 마주친 첫 번째 벽 — **SSH Permission Denied**를 다루겠다.
 
@@ -169,4 +169,4 @@ ssh -i /var/jenkins_home/.ssh/atms_deploy_key \
 
 # 다음에는, 배포에 성공한 후 곧바로 마주친 두 번째 미스터리 — 로그 한 줄 없이 뜨는 **CORS 403**을 다뤄보겠다.
 
-## ▶ [[🏧 ATMS - CICD 트러블슈팅(CORS 403편)]]
+## ▶ [[🚀 ATMS - CICD 트러블슈팅(CORS 403편)]]

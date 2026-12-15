@@ -12,27 +12,24 @@
 ---
 
 # 🆕 <font color="#92cddc">새로 추가된 글</font>
-> ### [[🏧 ATMS - PUT·DELETE가 막힌 서버에서 REST 설계]]
-> ### [[🏧 ATMS - 포트 없이 재기동 확인하기(프로세스 + 로그)]]
-> ### [[🏧 ATMS - 사용기록 자동화(메서드 이름이 곧 감사 로그)]]
-> ### [[🏧 ATMS - HTTPS 없이 비밀번호 보호하기(AES-GCM + RSA-OAEP)]]
-> ### [[🏧 ATMS - 로컬 DB 계정 잠김 방지(빌드할 때마다 잠기던 계정)]]
-> ### [[🏧 ATMS - 모듈 간 호출 무한 루프(웹서버 경유 라우팅의 함정)]]
-> ### [[🏧 ATMS - 폐쇄망 CICD 구성기(Gitea + Jenkins, 명령 고정 배포 키)]]
-> ### [[🏧 ATMS - JEUS 매니지드 서버 6개 구성기(게이트웨이를 걷어낸 이유)]]
-> ### [[🏧 ATMS - ELK Stack 구축(Kafka 기반 저널 스트리밍)]]
-> ### [[🏧 ATMS - CICD 구성]]
-> ### [[🐽 Oracle CHAR 타입 공백 패딩 — 트러블슈팅 & 재발 방지 가이드]]
-> ### [[💁 Tech Friends Mixer 2025 회고]]
-> ### [[🧑‍🤝‍🧑 AWSKRUG 플랫폼엔지니어링 모임 Agentic MCP for EKS 회고]]
-> ### [[☘ ANONI Chat - 모니터링 도구 적용(Elastic APM) + Slack알림]]
-> ### [[🍧 JPA의 영속성 상태와 데이터 Log 이슈]]
+> ### [[🏛 ATMS - PUT·DELETE가 막힌 서버에서 REST 설계]]
+> ### [[🚀 ATMS - 포트 없이 재기동 확인하기(프로세스 + 로그)]]
+> ### [[🔐 ATMS - 사용기록 자동화(메서드 이름이 곧 감사 로그)]]
+> ### [[🔐 ATMS - HTTPS 없이 비밀번호 보호하기(AES-GCM + RSA-OAEP)]]
+> ### [[🔐 ATMS - 로컬 DB 계정 잠김 방지(빌드할 때마다 잠기던 계정)]]
+> ### [[🏛 ATMS - 모듈 간 호출 무한 루프(웹서버 경유 라우팅의 함정)]]
+> ### [[🚀 ATMS - 폐쇄망 CICD 구성기(Gitea + Jenkins, 명령 고정 배포 키)]]
 
 
 ---
 # [[💻 프로젝트]] <font color="#7f7f7f" size=3.5px>🖱Click!</font>
 >- ## 🍃 **Spring Batch**
 >- ## 📀 **AnoniChat**
+>- ## 🏧 **ATMS**
+>	- 🚀 배포·CICD
+>	- 🏛 서버 구조
+>	- 🔐 보안·데이터
+>	- 📡 로그·저널
 >- ## 🌍 **Obsidian CI/CD**
 >- ## 💁 **infra settings**
 

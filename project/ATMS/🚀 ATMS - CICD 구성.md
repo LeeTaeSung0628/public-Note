@@ -1,4 +1,4 @@
-# 🏧 ATMS - CICD 구성
+# 🚀 ATMS - CICD 구성
 
 #프로젝트 #개발 #인프라 #CICD #Jenkins #Docker #GitLab
 
@@ -239,4 +239,4 @@ pipeline {
 
 # 다음에는, 첫 번째 벽이었던 **SSH Permission Denied**를 다뤄보겠다.
 
-## ▶ [[🏧 ATMS - CICD 트러블슈팅(SSH Permission Denied편)]]
+## ▶ [[🚀 ATMS - CICD 트러블슈팅(SSH Permission Denied편)]]

@@ -1,4 +1,4 @@
-# 🏧 ATMS - ELK Stack 구축(Kafka 기반 저널 스트리밍)
+# 📡 ATMS - ELK Stack 구축(Kafka 기반 저널 스트리밍)
 
 #프로젝트 #개발 #인프라 #Kafka #Elasticsearch #Kibana #AI #ClaudeCode
 
@@ -8,7 +8,7 @@
 
 지난 글 말미에 다음엔 모니터링(Prometheus + Grafana) 이야기를 하겠다고 예고했었는데, 그 전에 최근 작업한 **전자저널 실시간 검색 파이프라인** 구축이 먼저 마무리돼서 이 글부터 정리한다.
 
-## ▶ [[🏧 ATMS - CICD 트러블슈팅(CORS 403편)]]
+## ▶ [[🚀 ATMS - CICD 트러블슈팅(CORS 403편)]]
 
 ---
 
