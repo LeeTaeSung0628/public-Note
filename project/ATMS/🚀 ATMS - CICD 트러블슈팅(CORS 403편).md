@@ -1,4 +1,4 @@
-# 🏧 ATMS - CICD 트러블슈팅(CORS 403편)
+# 🚀 ATMS - CICD 트러블슈팅(CORS 403편)
 
 #프로젝트 #트러블슈팅 #CORS #Spring #SpringSecurity #AI #ClaudeCode
 
@@ -8,7 +8,7 @@
 
 지난 시간에는 Jenkins에서 배포 서버로 넘어가는 SSH 인증 문제를 네 단계 만에 해결했다.
 
-## ▶ [[🏧 ATMS - CICD 트러블슈팅(SSH Permission Denied편)]]
+## ▶ [[🚀 ATMS - CICD 트러블슈팅(SSH Permission Denied편)]]
 
 배포는 성공적으로 끝났다. 컨테이너 7개 모두 `Up` 상태. 그런데 브라우저로 접속해서 로그인을 시도하자 곧바로 두 번째 미스터리가 나타났다.
 
